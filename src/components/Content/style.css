@@ -1,0 +1,9 @@
+.Content {
+  flex: 1 1 auto;
+  font-family: 'Kurale', serif;
+  /* color: #94a2a2; */
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: calc(var(--gutter)) calc(var(--gutter) + 4px) calc(var(--gutter));
+}

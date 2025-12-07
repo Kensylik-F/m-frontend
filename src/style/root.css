@@ -1,0 +1,68 @@
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --app-bg: #ffffff;
+  --app-text: #111;
+  --tabbar-height: 56px;
+  --gutter: 12px;
+  --radius: 12px;
+  --app-height: 100vh;
+  --max-content-width: 880px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--app-bg);
+  color: var(--app-text);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  overflow-x: hidden;
+  font-family: 'Kurale', serif;
+  font-weight: 400;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+.Content {
+  height: 100vh;
+}
+.Section {
+  min-height: 100%;
+}
+html {
+  font-size: 16px;
+}
+@media (max-width: 420px) {
+  html {
+    font-size: 15px;
+  }
+}
+@media (max-width: 360px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+.AppLayout {
+  height: var(--app-height);
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--safe-top);
+  padding-bottom: calc(var(--tabbar-height) + var(--safe-bottom));
+  max-width: var(--max-content-width);
+  margin: 0 auto;
+  width: 100%;
+  overflow: hidden;
+}

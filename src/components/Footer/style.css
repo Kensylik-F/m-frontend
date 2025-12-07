@@ -1,0 +1,13 @@
+.TabbarWrapper {
+  position: fixed;
+  font-family: 'Kurale', serif;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  min-height: calc(var(--tabbar-height) + var(--safe-bottom));
+  /* padding-bottom: var(--safe-bottom); */
+  padding-bottom: 20px;
+  z-index: 1000;
+  background: var(--app-bg);
+  box-shadow: 0 -1px 8px rgba(0, 0, 0, 0.04);
+}

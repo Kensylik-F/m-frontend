@@ -1,0 +1,18 @@
+.PageCenter {
+  display: flex;
+  align-items: self-start;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  flex-direction: column;
+  min-height: 160px;
+  text-align: center;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.Section {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
